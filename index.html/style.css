@@ -1,7 +1,12 @@
 body{
     background-image: url(./images/math.png);
     font-family: 'Poppins', sans-serif;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0;
 }
+
 
 .calculator{
     background-color: white;
